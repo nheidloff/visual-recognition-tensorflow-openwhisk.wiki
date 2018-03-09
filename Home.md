@@ -28,7 +28,7 @@ http://visual-recognition-tensorflow.mybluemix.net/
 
 # Video
 
-* link to youtube video
+* https://www.youtube.com/watch?v=tgnXthkbT9o
 
 # Overview
 
