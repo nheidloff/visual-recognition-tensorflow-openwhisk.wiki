@@ -32,7 +32,9 @@ http://visual-recognition-tensorflow.mybluemix.net/
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
+This project contains a sample application which uses an extended MobileNet TensorFlow model to recognize different flower types. The predictions are executed by TensorFlow running in an OpenWhisk function.
+
+This project is an extension of the TensorFlow tutorial TensorFlow for Poets which describes how to retrain MobileNet's final layer of a neural network for new categories.
 
 When the reader has completed this journey, they will understand how to:
 
