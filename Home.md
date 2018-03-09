@@ -36,15 +36,23 @@ Two to three sentences about what the journey does and uses.
 
 When the reader has completed this journey, they will understand how to:
 
-* goal 1
-* goal 2
+* crate a TensorFlow model
+* deploy Docker images
+* create Cloud Functions
+* launch a simple Cloud Foundry web app
 
 # Flow
 
-![](link to architecture.png)
+![](https://github.com/IBM/visual-recognition-tensorflow-openwhisk/doc/source/images/architecture.png)
 
-1. Step 1
-2. Step 2
+1. Images are read from object storage to train TensorFlow
+2. Models are stored back in object storage
+3. A second classifer image reads model from object storage
+4. user uploads an image to the web app for classification
+5. image converted to base64
+6. API action invokes the classifier action
+7. classification result returned as JSON
+8. prediction shown to user through UI
 
 # Included components
 
