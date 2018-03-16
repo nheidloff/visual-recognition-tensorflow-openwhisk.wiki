@@ -84,5 +84,7 @@ http://heidloff.net/article/visual-recognition-tensorflow
 
 # Links
 
-* [title](link): description
-
+* [TensorFlow for Poets](https://codelabs.developers.google.com/codelabs/tensorflow-for-poets/#0): How to run TensorFlow on a single machine, and train a simple classifier to classify images of flowers.
+* [IBM adds support for Google’s Tensorflow to its PowerAI machine learning framework](https://techcrunch.com/2017/01/26/ibm-adds-support-for-googles-tensorflow-to-its-powerai-deep-learning-framework/): TechCrunch blog post
+* [Getting started with TensorFlow](https://www.ibm.com/developerworks/library/cc-get-started-tensorflow/): This tutorial provides an overview of the TensorFlow system, including the framework's benefits, supported platforms, installation considerations, and supported languages and bindings.
+* [Serving deep learning models in a serverless platform](https://arxiv.org/pdf/1710.08460.pdf):  A scientific paper that evaluates  the  suitability  of  a  serverless  computing  environment for the inferencing  of large neural network models.
